@@ -1,0 +1,5 @@
+# TIPO;NOME;LOGIN;SENHA
+ADMIN;Administrador do Sistema;admin;admin123
+CLIENTE;Maria Silva;maria;1234
+CLIENTE;João Pereira;joao;1234
+CLIENTE;Ana Oliveira;ana;1234

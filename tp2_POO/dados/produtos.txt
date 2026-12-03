@@ -1,0 +1,10 @@
+# FISICO;CODIGO;NOME;PRECO;DESCRICAO;CATEGORIA;ESTOQUE;PESO
+# DIGITAL;CODIGO;NOME;PRECO;DESCRICAO;CATEGORIA;TAM_MB;LINK
+FISICO;101;Notebook Ultrafino 15";3499.90;Notebook com 16GB RAM, SSD 512GB e tela Full HD.;Informática;1;1.800
+FISICO;102;Mouse Sem Fio Ergonômico;89.90;Mouse óptico recarregável com 6 botões e sensor de alta precisão.;Periféricos;25;0.250
+FISICO;103;Teclado Mecânico RGB;249.90;Teclado mecânico ABNT2 com switches táteis e iluminação RGB.;Periféricos;12;0.950
+FISICO;104;Livro: POO em Java;119.50;Guia completo de Programação Orientada a Objetos com exemplos práticos em Java.;Livros;11;0.700
+FISICO;105;Headset Gamer Surround;279.00;Fone com áudio 7.1, microfone com cancelamento de ruído e almofadas macias.;Áudio;6;0.450
+DIGITAL;201;E-book: Padrões de Projeto;49.90;Livro digital em PDF sobre os principais padrões de projeto em Java.;Livros Digitais;18.50;https://loja.ufop.br/downloads/padroes-projeto.pdf
+DIGITAL;202;Curso Completo de Java e Swing;199.00;Curso em vídeo com mais de 40 horas sobre desenvolvimento desktop com Java Swing.;Cursos;1450.00;https://loja.ufop.br/downloads/curso-java-swing.zip
+DIGITAL;203;Licença Antivírus Pro (1 ano);79.90;Proteção completa para 1 computador com atualizações automáticas por 12 meses.;Softwares;85.00;https://loja.ufop.br/downloads/antivirus-pro-key
